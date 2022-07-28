@@ -10,4 +10,6 @@ openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout domain.key -out dom
 
 ```
 docker run --rm --entrypoint htpasswd registry:v2 -Bbn dockman qwerty > tmp/nginx.htpasswd
+docker run --rm --entrypoint htpasswd registry:2 -Bbn dockman qwerty > tmp/nginx.htpasswd
+
 ```
