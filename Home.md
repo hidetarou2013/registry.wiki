@@ -21,3 +21,6 @@ docker login -u=dockman private3.registry.local:5043
 
 
 ![private3](https://user-images.githubusercontent.com/4464219/181506106-226cfab6-652e-416a-98e0-e5e82a56a9cf.png)
+
+
+http://private3.registry.local:9080/
