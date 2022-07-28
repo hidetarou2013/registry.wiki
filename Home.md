@@ -14,3 +14,7 @@ docker run --rm --entrypoint htpasswd registry:2 -Bbn dockman qwerty > tmp/nginx
 
 docker run --entrypoint htpasswd registry:2 -Bbn dockman qwerty > tmp/htpasswd
 ```
+
+```
+docker login -u=dockman private3.registry.local:5043
+```
